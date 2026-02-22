@@ -1,0 +1,39 @@
+Susu29, Sat, 21 Feb 2026 19:12:42 -0400, Added some .gitkeep to keep empty folder structure
+Susu29, Sat, 21 Feb 2026 19:10:58 -0400, Another try with gitignore
+Susu29, Sat, 21 Feb 2026 19:03:40 -0400, Re-Added cached files to .gitignore
+Susu29, Sat, 21 Feb 2026 19:01:59 -0400, Added cached files to .gitignore
+Susu29, Sat, 21 Feb 2026 18:52:44 -0400, Updated readme & PBIT
+Susu29, Mon, 9 Feb 2026 16:04:07 -0300, Update 2026 - Overall improvements, modified structure of select_raw_files. Also now include the JSON merging for the streaming history
+Susu29, Sun, 8 Feb 2026 23:28:33 -0300, Update 2026 : Added an orchestrator script, should be the final version
+Susu29, Sun, 8 Feb 2026 17:08:16 -0300, Update 2026 : Project optimised. Only need to do subfolders for results files & global orchestration
+Susu29, Sun, 8 Feb 2026 13:28:43 -0300, Update 2026 : Update of selected fields during the conversions to csv
+Susu29, Sun, 8 Feb 2026 03:06:31 -0300, Update 2026 : Globally improved the whole project
+Susu29, Sun, 8 Feb 2026 00:18:12 -0300, Update 2026 - Big refinements on select_files, request_media_data
+Susu29, Sat, 7 Feb 2026 16:23:33 -0300, 2026 Update : Improved token_manager
+Susu29, Sat, 7 Feb 2026 02:49:15 -0300, Improve LucasFlow, 2026 - Removed all files from Spotify API
+Susu29, Sat, 7 Feb 2026 02:45:04 -0300, Syntax fix on select_files.py
+Susu29, Wed, 21 May 2025 21:55:38 +0200, From nested and unpraticable json to clean (except for albums) csv and creation of SQL database with SQLITE
+Susu29, Thu, 15 May 2025 00:51:16 +0200, Data fully requested from spotify API - Files treated - Backup folder ok without big album file
+Susu29, Thu, 15 May 2025 00:34:43 +0200, Data fully requested from spotify API - Files treated - Backup folder ok
+Susu29, Wed, 14 May 2025 23:27:10 +0200, Adapted the whole file to become compatible with artists and albums requests, commit v2
+Susu29, Wed, 14 May 2025 23:24:19 +0200, Adapted the whole file to become compatible with artists and albums requests
+Susu29, Wed, 14 May 2025 13:45:26 +0200, Comments added on all files
+Susu29, Wed, 14 May 2025 13:14:07 +0200, Artist and album list effective.
+Susu29, Wed, 14 May 2025 01:39:55 +0200, Natta, matching_data_check added
+Susu29, Tue, 13 May 2025 15:11:34 +0200, Retrieved all song data. Need to check if every song is here
+Susu29, Tue, 13 May 2025 02:11:19 +0200, Natta
+Susu29, Mon, 12 May 2025 23:20:03 +0200, Before dif branch
+Susu29, Thu, 8 May 2025 00:13:00 +0200, Cleaning files on remote repo
+Susu29, Wed, 7 May 2025 17:06:55 +0200, I think this is the final version :)
+Susu29, Wed, 7 May 2025 02:15:30 +0200, Nattaaa. Folder fixed yay
+Susu29, Wed, 7 May 2025 00:51:12 +0200, Token update
+Susu29, Mon, 5 May 2025 01:59:30 +0200, Good night tempfile
+Susu29, Sun, 4 May 2025 14:55:49 +0200, Seems working but csv and json building to check
+Susu29, Sun, 4 May 2025 14:22:49 +0200, Third function before test
+Susu29, Sat, 3 May 2025 15:43:53 +0200, This is the commit
+Susu29, Sat, 3 May 2025 15:42:48 +0200, Everything commit before writing function
+Susu29, Sat, 3 May 2025 00:21:12 +0200, Before interaction with api
+Susu29, Fri, 2 May 2025 13:21:10 +0200, Functional but not automatic spotify request
+Susu29, Thu, 1 May 2025 23:01:25 +0200, First nice working version
+Susu29, Thu, 1 May 2025 16:36:50 +0200, Lucas
+Susu29, Thu, 1 May 2025 15:48:10 +0200, First commit i guess

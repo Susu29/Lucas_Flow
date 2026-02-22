@@ -1,0 +1,11 @@
+.env
+result_files/*.csv
+result_files/*.db
+result_files/**/*.json
+!result_files/genre_category.csv
+backup_api_answers/
+final_bi_files/
+__pycache__/
+.vscode/
+raw_files/*.json
+**/.DS_Store
